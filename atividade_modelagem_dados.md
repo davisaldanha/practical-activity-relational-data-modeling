@@ -144,12 +144,12 @@ Com o modelo lógico validado pelo(a) professor(a), implemente o banco de dados 
 
 #### Passo a passo:
 
-**4.1 — Criar o banco de dados**
+**3.1 — Criar o banco de dados**
 ```sql
 CREATE DATABASE nome_do_sistema;
 ```
 
-**4.2 — Criar as tabelas (DDL)**
+**3.2 — Criar as tabelas (DDL)**
 
 Escreva os comandos `CREATE TABLE` para todas as entidades, respeitando:
 - Tipos de dados adequados (`VARCHAR`, `INTEGER`, `NUMERIC`, `DATE`, `BOOLEAN`, etc.)
@@ -169,13 +169,13 @@ CREATE TABLE cliente (
 );
 ```
 
-**4.3 — Popular as tabelas (DML)**
+**3.3 — Popular as tabelas (DML)**
 
 Insira pelo menos **5 registros** em cada tabela principal usando `INSERT INTO`.
 
 ---
 
-### Etapa 5 — Apresentação e Entrega
+### Etapa 4 — Apresentação e Entrega
 
 Cada equipe terá **5 minutos** para apresentar:
 
